@@ -1,0 +1,29 @@
+{
+  "name": "guoqiu-agent",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3100",
+    "build": "next build",
+    "start": "next start -p 3100",
+    "seed": "node scripts/seed.mjs",
+    "test:rules": "tsc -p tsconfig.test.json && node scripts/test_rules.cjs && node scripts/test_parse.cjs",
+    "test:parse": "node scripts/test_parse.cjs",
+    "test:p0": "node scripts/test_p0_api.cjs",
+    "fake:llm": "node scripts/fake_llm.cjs"
+  },
+  "dependencies": {
+    "@swc/helpers": "^0.5.23",
+    "mammoth": "^1.13.0",
+    "next": "16.4.3",
+    "pdf-parse": "^2.4.5",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.0"
+  }
+}

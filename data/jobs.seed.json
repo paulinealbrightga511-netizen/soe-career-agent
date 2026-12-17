@@ -1,0 +1,1450 @@
+{
+  "campaigns": [
+    {
+      "id": "cmcc-2027",
+      "company_id": "central-05",
+      "title": "中国移动 2027 校园招聘",
+      "graduation_year": 2027,
+      "status": "报名中",
+      "published_at": "2026-09-16",
+      "checked_at": "2026-10-29",
+      "official_url": "https://job.10086.cn",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=d1075161341d471c9f25a6d6cc2764b4",
+      "note": "集团统招，55+ 引才单位。统一笔试 2026-10-24 已举行；后续批次与具体截止以官网为准。"
+    },
+    {
+      "id": "ct-2027",
+      "company_id": "central-04",
+      "title": "中国电信 2027 年度校园招聘",
+      "graduation_year": 2027,
+      "status": "报名中",
+      "published_at": "2026-08-24",
+      "checked_at": "2026-10-29",
+      "official_url": "https://job.chinatelecom.com.cn",
+      "source_url": "https://scc.shzu.edu.cn/campus/view/id/1117813",
+      "note": "高校就业网页面显示 2026-11-22 过期，这是平台展示期限，不是企业官方截止；官网未公布明确截止日期。"
+    },
+    {
+      "id": "unicom-2027",
+      "company_id": "central-06",
+      "title": "中国联通“新苗计划”2027 校园招聘",
+      "graduation_year": 2027,
+      "status": "报名中",
+      "published_at": "2026-09-29",
+      "checked_at": "2026-10-29",
+      "official_url": "https://www.chinaunicom.com.cn",
+      "source_url": "https://smcareer.xmu.edu.cn/info/1008/32515.htm",
+      "note": "流程：投递（8 月底起）→ 筛选（9–10 月）→ 统一笔试（11 月上旬）→ 面试（11–12 月）。"
+    },
+    {
+      "id": "cnd-2027",
+      "company_id": "fujian-06",
+      "title": "建发集团 2027 届秋季校园招聘",
+      "graduation_year": 2027,
+      "status": "报名中",
+      "published_at": "2026-09-14",
+      "checked_at": "2026-10-29",
+      "official_url": "https://campus.chinacnd.com",
+      "source_url": "https://www.ncss.cn/student/jobs/6PCn5zF3fM3ALdUWEnF1uQ/detail.html",
+      "note": "招聘 600 人，工作地厦门及全球；对象为 2026 年 9 月至 2027 年 8 月毕业的应届生。"
+    },
+    {
+      "id": "sgcc-2027",
+      "company_id": "central-01",
+      "title": "国家电网 2027 年招聘高校毕业生",
+      "graduation_year": 2027,
+      "status": "待核实",
+      "published_at": "2026-10-19",
+      "checked_at": "2026-10-29",
+      "official_url": "https://zhaopin.sgcc.com.cn",
+      "source_url": "https://jyw.mnnu.edu.cn/campus/view/id/697971",
+      "note": "公告由高校就业网转载，发布日 2026-10-19；国网官网公告为图片/需登录，正文尚未取得，批次与截止待核实。"
+    },
+    {
+      "id": "csic709-2027",
+      "company_id": "central-43",
+      "title": "中国船舶集团第七〇九研究所 2027 年校园招聘",
+      "graduation_year": 2027,
+      "status": "公告已发布",
+      "published_at": "2026-09-22",
+      "checked_at": "2026-10-30",
+      "official_url": "http://u.51job.com/imARNrn",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=7a7a4a57e9464d7bbf6f05b0b407bce9",
+      "note": "公告发布于 2026-09-22，未公布报名截止日期；投递入口为公告指定的 51job 页面。"
+    },
+    {
+      "id": "cetc12-2027",
+      "company_id": "central-44",
+      "title": "中国电科十二所 2027 年校园招聘",
+      "graduation_year": 2027,
+      "status": "公告已发布",
+      "published_at": "2026-09-24",
+      "checked_at": "2026-10-30",
+      "official_url": null,
+      "source_url": "https://jdjyw.jlu.edu.cn/mportal/recruit/details?id=b8417f5526a04418b94120de0192d5bb",
+      "note": "公告发布于 2026-09-24，未公布截止日期；简历发送至 cetc12hr1@cetc.com.cn。"
+    },
+    {
+      "id": "cec-2027",
+      "company_id": "central-07",
+      "title": "中国电子信息产业集团 2027 届校园招聘",
+      "graduation_year": 2027,
+      "status": "公告已发布",
+      "published_at": "2026-09-08",
+      "checked_at": "2026-10-30",
+      "official_url": "https://career.cec.com.cn/",
+      "source_url": "https://jdjyw.jlu.edu.cn/mportal/recruit/details?id=357927bc887841c0b77a636c7549fe1e",
+      "note": "公告发布于 2026-09-08，未公布截止日期；以官网岗位为准。"
+    },
+    {
+      "id": "sgit-2027",
+      "company_id": "central-46",
+      "title": "国网信通产业集团 2027 届校园招聘（提前批）",
+      "graduation_year": 2027,
+      "status": "报名中",
+      "published_at": "2026-10-09",
+      "checked_at": "2026-10-30",
+      "official_url": "https://campus.51job.com/SGIT2027/",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=59f3609ca6784e11881d82a950e9e945",
+      "note": "提前批网申截止 2026 年 10 月底（公告原文）；国家电网统一招聘第一批预计 2026 年 11—12 月，以国网招聘平台公告为准。"
+    },
+    {
+      "id": "fjtelecom-2027",
+      "company_id": "fujian-09",
+      "title": "2027 中国电信福建公司校园招聘",
+      "graduation_year": 2027,
+      "status": "报名中",
+      "published_at": "2026-09-22",
+      "checked_at": "2026-10-30",
+      "official_url": "https://job.fjtelecom.com",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=8e494e84499f4809abe4c7692ddee0c3",
+      "note": "公告发布于 2026-09-22；统一笔试报名截止 2027-03-28 22:00；简历投递截止日期未单独公布。"
+    },
+    {
+      "id": "yiligiao-2027",
+      "company_id": "fujian-10",
+      "title": "国网信通产业集团 2027 届校招·厦门大学站",
+      "graduation_year": 2027,
+      "status": "报名中",
+      "published_at": "2026-10-20",
+      "checked_at": "2026-10-30",
+      "official_url": "https://campus.51job.com/SGIT2027/",
+      "source_url": "https://smcareer.xmu.edu.cn/info/1008/34055.htm",
+      "note": "厦门大学就业网 2026-10-20 发布的宣讲会公告，含岗位表；简历投递邮箱 1667018530@qq.com。"
+    },
+    {
+      "id": "cnpc-nw-2027",
+      "company_id": "central-47",
+      "title": "中国石油勘探开发研究院西北分院 2027 届研究生校园招聘",
+      "graduation_year": 2027,
+      "status": "已截止",
+      "published_at": "2026-09-29",
+      "checked_at": "2026-10-30",
+      "official_url": "https://zhaopin.cnpc.com.cn/",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=9b4f62deef07419d864b1198716e170c",
+      "note": "集团招聘平台开放时间 2026-09-09 至 2026-10-15，已截止；分院邮箱接收简历。"
+    },
+    {
+      "id": "boc-soft-2027",
+      "company_id": "central-48",
+      "title": "中国银行软件中心 2027 年校园招聘",
+      "graduation_year": 2027,
+      "status": "已截止",
+      "published_at": "2026-09-07",
+      "checked_at": "2026-10-30",
+      "official_url": "https://campus.chinahr.com/pages/2027-boc",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=f8b5874fd3bb496da8bb2d6581ac66f5",
+      "note": "报名截至 2026-10-09，已截止；统一笔试在 2026 年 10 月中下旬。"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "cmcc-2027-tech",
+      "campaign_id": "cmcc-2027",
+      "title": "技术类：智算 / 云计算 / 大数据 / AI 方向",
+      "employer_name": "中国移动通信有限公司",
+      "job_family": "技术类",
+      "locations": "全国",
+      "graduation_years": "2027 届；2026 届未就业",
+      "education": "本科及以上",
+      "majors": [
+        "计算机类",
+        "电子信息类",
+        "自动化类",
+        "数学类",
+        "统计学类"
+      ],
+      "related_majors": [],
+      "major_note": "公告原文列出的专业：通信类、电子信息类、计算机类、集成电路类、自动化类、数学类、人工智能类、统计学类、物理学类、经济学类、公共管理类。",
+      "headcount": "集团合计 500 人（含本科 250）",
+      "application_url": "https://job.10086.cn",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "summary": "覆盖通信网络、网络安全、智算开发、云计算、大数据、AI 大模型算法等岗位；技术类岗位集中在算力与人工智能专区。",
+      "requirements": [
+        "2027 届全球高校毕业生；2026 届普通高校毕业未就业学生",
+        "本科及以上",
+        "专业以公告列举的专业类为准，具体岗位要求以官网为准"
+      ],
+      "process": [
+        "网申（9 月起）",
+        "在线统一笔试（10 月 24 日）",
+        "面试（10–12 月）",
+        "体检与 offer（11–12 月）",
+        "入职（2027 年 1–8 月）"
+      ],
+      "materials": [
+        "以官网岗位申请页为准"
+      ]
+    },
+    {
+      "id": "cmcc-2027-market",
+      "campaign_id": "cmcc-2027",
+      "title": "市场类：政企客户经理 / 市场运营 / 营销策划",
+      "employer_name": "中国移动通信有限公司",
+      "job_family": "市场类",
+      "locations": "全国",
+      "graduation_years": "2027 届；2026 届未就业",
+      "education": "本科及以上",
+      "majors": [
+        "工商管理类",
+        "经济学类",
+        "新闻传播学类",
+        "公共管理类"
+      ],
+      "related_majors": [],
+      "major_note": "公告未按岗位细分专业；上列为与岗位方向相关的公告专业类，最终以官网为准。",
+      "headcount": "集团合计 500 人（含本科 250）",
+      "application_url": "https://job.10086.cn",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "summary": "政企客户经理、市场运营、渠道管理、营销策划等市场类岗位。",
+      "requirements": [
+        "2027 届或 2026 届未就业",
+        "本科及以上",
+        "专业以官网岗位要求为准"
+      ],
+      "process": [
+        "网申",
+        "统一笔试",
+        "面试",
+        "体检与 offer"
+      ],
+      "materials": [
+        "以官网岗位申请页为准"
+      ]
+    },
+    {
+      "id": "cmcc-2027-general",
+      "campaign_id": "cmcc-2027",
+      "title": "综合类：财务 / 法律合规 / 人力资源",
+      "employer_name": "中国移动通信有限公司",
+      "job_family": "综合类",
+      "locations": "全国",
+      "graduation_years": "2027 届；2026 届未就业",
+      "education": "本科及以上",
+      "majors": [
+        "工商管理类",
+        "法学类",
+        "公共管理类"
+      ],
+      "related_majors": [],
+      "major_note": "公告未按岗位细分专业，最终以官网为准。",
+      "headcount": "集团合计 500 人（含本科 250）",
+      "application_url": "https://job.10086.cn",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "summary": "财务管理、法律合规管理、人力资源管理、综合管理等岗位。",
+      "requirements": [
+        "2027 届或 2026 届未就业",
+        "本科及以上"
+      ],
+      "process": [
+        "网申",
+        "统一笔试",
+        "面试",
+        "体检与 offer"
+      ],
+      "materials": [
+        "以官网岗位申请页为准"
+      ]
+    },
+    {
+      "id": "ct-2027-tech",
+      "campaign_id": "ct-2027",
+      "title": "集团统招：技术岗（岗位以官网为准）",
+      "employer_name": "中国电信集团有限公司",
+      "job_family": "技术类",
+      "locations": "全国",
+      "graduation_years": "2027 届",
+      "education": "本科及以上",
+      "majors": [],
+      "related_majors": [
+        "计算机类",
+        "电子信息类",
+        "自动化类"
+      ],
+      "major_note": "公告正文未逐岗列出专业；高校就业网展示的需求专业含网络空间安全、计算机科学与技术、软件工程等，最终以官网为准。",
+      "headcount": "未公布",
+      "application_url": "https://job.chinatelecom.com.cn",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "summary": "中国电信 2027 年度校园招聘集团统招，具体岗位、单位与专业要求需在官网选择。",
+      "requirements": [
+        "2027 届高校毕业生",
+        "本科及以上",
+        "具体专业要求以官网岗位为准"
+      ],
+      "process": [
+        "网申",
+        "笔试/测评",
+        "面试",
+        "录用"
+      ],
+      "materials": [
+        "以官网为准"
+      ]
+    },
+    {
+      "id": "unicom-2027-tech",
+      "campaign_id": "unicom-2027",
+      "title": "技术类：网络通信 / 人工智能 / 云计算 / 网信安全",
+      "employer_name": "中国联合网络通信集团有限公司",
+      "job_family": "技术类",
+      "locations": "全国",
+      "graduation_years": "2027 届；2026 届未就业",
+      "education": "本科及以上",
+      "majors": [
+        "计算机类",
+        "电子信息类",
+        "自动化类"
+      ],
+      "related_majors": [],
+      "major_note": "“闪耀新苗”专项面向网络通信、人工智能、云计算、大数据、网信安全、数智应用、量子通信等重点技术领域，具体专业以各单位要求为准。",
+      "headcount": "未公布",
+      "application_url": "https://www.chinaunicom.com.cn",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "summary": "新苗计划技术方向，覆盖网络通信、AI、云计算、大数据与网信安全；另设“闪耀新苗”专项。",
+      "requirements": [
+        "2027 届本科/硕士/博士；2026 届未就业",
+        "重点技术领域相关专业",
+        "具体以各单位招聘要求为准"
+      ],
+      "process": [
+        "投递简历（8 月底起）",
+        "简历筛选（9–10 月）",
+        "在线统一笔试（11 月上旬）",
+        "面试测评（11–12 月）",
+        "体检签约（2027 年 1–3 月）"
+      ],
+      "materials": [
+        "以官网为准"
+      ]
+    },
+    {
+      "id": "cnd-2027-supply",
+      "campaign_id": "cnd-2027",
+      "title": "建发股份：国际外派 / 进出口 / 国内业务岗",
+      "employer_name": "厦门建发股份有限公司",
+      "job_family": "业务类",
+      "locations": "厦门 / 全球",
+      "graduation_years": "2026.9–2027.8 毕业",
+      "education": "本科及以上",
+      "majors": [],
+      "related_majors": [
+        "经济与贸易类",
+        "工商管理类",
+        "外国语言文学类"
+      ],
+      "major_note": "招聘简章标注“专业不限”；上列为岗位方向参考，不是硬性专业限制。",
+      "headcount": "集团合计 600 人",
+      "application_url": "https://campus.chinacnd.com",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "summary": "供应链运营方向，含国际外派、进出口业务与国内业务；工作地覆盖全球。",
+      "requirements": [
+        "2026 年 9 月至 2027 年 8 月毕业",
+        "本科及以上",
+        "专业不限"
+      ],
+      "process": [
+        "网申",
+        "测评/笔试",
+        "面试",
+        "录用"
+      ],
+      "materials": [
+        "以官网为准"
+      ],
+      "majors_unrestricted": true,
+      "job_level": "direction"
+    },
+    {
+      "id": "cnd-2027-ai",
+      "campaign_id": "cnd-2027",
+      "title": "建发房产：数智 AI 岗",
+      "employer_name": "建发房地产集团有限公司",
+      "job_family": "技术类",
+      "locations": "厦门",
+      "graduation_years": "2026.9–2027.8 毕业",
+      "education": "本科及以上",
+      "majors": [],
+      "related_majors": [
+        "计算机类",
+        "数学类",
+        "统计学类"
+      ],
+      "major_note": "简章标注“专业不限”；上列为岗位方向参考。",
+      "headcount": "集团合计 600 人",
+      "application_url": "https://campus.chinacnd.com",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "summary": "地产板块的数字化与 AI 应用岗位，偏数据分析、智能化系统落地。",
+      "requirements": [
+        "2026 年 9 月至 2027 年 8 月毕业",
+        "本科及以上",
+        "专业不限"
+      ],
+      "process": [
+        "网申",
+        "测评/笔试",
+        "面试",
+        "录用"
+      ],
+      "materials": [
+        "以官网为准"
+      ],
+      "majors_unrestricted": true,
+      "job_level": "direction"
+    },
+    {
+      "id": "cnd-2027-design",
+      "campaign_id": "cnd-2027",
+      "title": "建发房产：设计 / 营销管理岗",
+      "employer_name": "建发房地产集团有限公司",
+      "job_family": "设计营销类",
+      "locations": "厦门及项目所在城市",
+      "graduation_years": "2026.9–2027.8 毕业",
+      "education": "本科及以上",
+      "majors": [],
+      "related_majors": [
+        "建筑类",
+        "设计学类",
+        "新闻传播学类"
+      ],
+      "major_note": "简章标注“专业不限”；上列为岗位方向参考，不是硬性专业限制。",
+      "headcount": "集团合计 600 人",
+      "application_url": "https://campus.chinacnd.com",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "summary": "设计管理与营销管理方向，适合建筑、设计、传播类专业关注。",
+      "requirements": [
+        "2026 年 9 月至 2027 年 8 月毕业",
+        "本科及以上",
+        "专业不限"
+      ],
+      "process": [
+        "网申",
+        "测评/笔试",
+        "面试",
+        "录用"
+      ],
+      "materials": [
+        "以官网为准"
+      ],
+      "majors_unrestricted": true,
+      "job_level": "direction"
+    },
+    {
+      "id": "cnd-2027-mall",
+      "campaign_id": "cnd-2027",
+      "title": "红星美凯龙：企划营销 / 互联网运营",
+      "employer_name": "红星美凯龙家居集团股份有限公司",
+      "job_family": "市场运营类",
+      "locations": "全国",
+      "graduation_years": "2026.9–2027.8 毕业",
+      "education": "本科及以上",
+      "majors": [],
+      "related_majors": [
+        "新闻传播学类",
+        "设计学类",
+        "工商管理类",
+        "计算机类"
+      ],
+      "major_note": "简章标注“专业不限”；上列为岗位方向参考。",
+      "headcount": "集团合计 600 人",
+      "application_url": "https://campus.chinacnd.com",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "summary": "家居商业运营方向，含企划营销、招商管理、互联网运营与楼层管理。",
+      "requirements": [
+        "2026 年 9 月至 2027 年 8 月毕业",
+        "本科及以上",
+        "专业不限"
+      ],
+      "process": [
+        "网申",
+        "测评/笔试",
+        "面试",
+        "录用"
+      ],
+      "materials": [
+        "以官网为准"
+      ],
+      "majors_unrestricted": true,
+      "job_level": "direction"
+    },
+    {
+      "id": "cnd-2027-med",
+      "campaign_id": "cnd-2027",
+      "title": "建发健康：临床医师",
+      "employer_name": "厦门建发健康集团有限公司",
+      "job_family": "医疗类",
+      "locations": "厦门",
+      "graduation_years": "2026.9–2027.8 毕业",
+      "education": "本科及以上",
+      "majors": [
+        "临床医学类"
+      ],
+      "related_majors": [],
+      "major_note": "医师岗位需相应执业资格，简章未展开，报名前须核对官网岗位说明。",
+      "headcount": "集团合计 600 人",
+      "application_url": "https://campus.chinacnd.com",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "summary": "建发健康板块临床医师岗位，另有医疗设备维保工程师、临床研究协调员。",
+      "requirements": [
+        "2026 年 9 月至 2027 年 8 月毕业",
+        "临床医学相关专业",
+        "执业资格要求以官网为准"
+      ],
+      "process": [
+        "网申",
+        "面试",
+        "录用"
+      ],
+      "materials": [
+        "以官网为准"
+      ],
+      "majors_unrestricted": true,
+      "job_level": "direction"
+    },
+    {
+      "id": "cnd-2027-tech",
+      "campaign_id": "cnd-2027",
+      "title": "建发致新：技术岗（研发 / 产品 / AI）",
+      "employer_name": "厦门建发致新医疗科技集团股份有限公司",
+      "job_family": "技术类",
+      "locations": "厦门 / 全国",
+      "graduation_years": "2026.9–2027.8 毕业",
+      "education": "本科及以上",
+      "majors": [],
+      "related_majors": [
+        "计算机类",
+        "电子信息类",
+        "生物医学工程类"
+      ],
+      "major_note": "简章标注“专业不限”；上列为岗位方向参考。",
+      "headcount": "集团合计 600 人",
+      "application_url": "https://campus.chinacnd.com",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "summary": "医疗供应链企业的研发、产品与 AI 岗位。",
+      "requirements": [
+        "2026 年 9 月至 2027 年 8 月毕业",
+        "本科及以上",
+        "专业不限"
+      ],
+      "process": [
+        "网申",
+        "测评/笔试",
+        "面试",
+        "录用"
+      ],
+      "materials": [
+        "以官网为准"
+      ],
+      "majors_unrestricted": true,
+      "job_level": "direction"
+    },
+    {
+      "id": "csic709-soft",
+      "campaign_id": "csic709-2027",
+      "title": "软件工程师（硕士）",
+      "employer_name": "中国船舶集团有限公司第七〇九研究所",
+      "job_family": "技术类",
+      "locations": "武汉",
+      "graduation_years": "2027 届",
+      "education": "硕士",
+      "majors": [
+        "计算机类"
+      ],
+      "related_majors": [],
+      "major_note": "公告需求专业含计算机科学与技术、软件工程、人工智能、网络空间安全等；未逐岗细分到单一专业。",
+      "headcount": "全所 40 人（含博士）",
+      "application_url": "http://u.51job.com/imARNrn",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "公告已发布",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "七〇九所硕士技术岗，方向覆盖芯片、模块、设备、系统与软件，工作地武汉。",
+      "requirements": [
+        "2027 届硕士毕业生",
+        "计算机、软件工程、人工智能、网络空间安全等相关专业",
+        "通过线上测评与专业面试"
+      ],
+      "process": [
+        "简历投递",
+        "线上测评",
+        "专业面试",
+        "offer",
+        "入职报到"
+      ],
+      "materials": [
+        "以 51job 投递页面为准"
+      ]
+    },
+    {
+      "id": "csic709-algo",
+      "campaign_id": "csic709-2027",
+      "title": "算法工程师（硕士）",
+      "employer_name": "中国船舶集团有限公司第七〇九研究所",
+      "job_family": "技术类",
+      "locations": "武汉",
+      "graduation_years": "2027 届",
+      "education": "硕士",
+      "majors": [
+        "计算机类",
+        "数学类"
+      ],
+      "related_majors": [],
+      "major_note": "公告将算法工程师列入硕士需求岗位，需求专业含计算机、数学、控制科学与工程等。",
+      "headcount": "全所 40 人（含博士）",
+      "application_url": "http://u.51job.com/imARNrn",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "公告已发布",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "面向自主可控信息装备的算法岗位，工作地武汉。",
+      "requirements": [
+        "2027 届硕士毕业生",
+        "计算机、数学、控制等相关专业",
+        "通过线上测评与专业面试"
+      ],
+      "process": [
+        "简历投递",
+        "线上测评",
+        "专业面试",
+        "offer",
+        "入职报到"
+      ],
+      "materials": [
+        "以 51job 投递页面为准"
+      ]
+    },
+    {
+      "id": "csic709-sys",
+      "campaign_id": "csic709-2027",
+      "title": "系统设计师（博士）",
+      "employer_name": "中国船舶集团有限公司第七〇九研究所",
+      "job_family": "技术类",
+      "locations": "武汉",
+      "graduation_years": "2027 届",
+      "education": "博士",
+      "majors": [
+        "计算机类",
+        "电子信息类"
+      ],
+      "related_majors": [],
+      "major_note": "公告单列博士需求岗位为系统设计师，专业范围见公告需求专业。",
+      "headcount": "全所 40 人（含硕士）",
+      "application_url": "http://u.51job.com/imARNrn",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "公告已发布",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "博士系统设计师，参与自主可控信息装备总体设计。",
+      "requirements": [
+        "2027 届博士毕业生",
+        "计算机、电子信息等相关专业"
+      ],
+      "process": [
+        "简历投递",
+        "线上测评",
+        "专业面试",
+        "offer",
+        "入职报到"
+      ],
+      "materials": [
+        "以 51job 投递页面为准"
+      ]
+    },
+    {
+      "id": "cetc12-vacuum",
+      "campaign_id": "cetc12-2027",
+      "title": "真空电子器件研制",
+      "employer_name": "中国电子科技集团公司第十二研究所",
+      "job_family": "技术类",
+      "locations": "北京",
+      "graduation_years": "2027 届",
+      "education": "硕士及以上",
+      "majors": [
+        "计算机类",
+        "电子信息类",
+        "材料类",
+        "自动化类"
+      ],
+      "related_majors": [],
+      "major_note": "公告岗位表第 1 行：真空电子器件研制，所需专业含计算机科学与技术类、软件工程类、电子信息类等。",
+      "headcount": "50 人（全所）",
+      "application_url": null,
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "公告已发布",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "微波电真空器件研制，北京朝阳，事业编制、可解决北京户口。",
+      "requirements": [
+        "2027 届硕士或博士",
+        "计算机、软件工程、电子信息、材料等相关专业",
+        "邮件投递：cetc12hr1@cetc.com.cn"
+      ],
+      "process": [
+        "邮件投递简历",
+        "简历筛选",
+        "专业面试",
+        "综合测试",
+        "体检",
+        "沟通签约"
+      ],
+      "materials": [
+        "个人简历（邮件名：姓名+毕业院校+专业）"
+      ]
+    },
+    {
+      "id": "cec-soft",
+      "campaign_id": "cec-2027",
+      "title": "软件开发工程师",
+      "employer_name": "中国电子信息产业集团有限公司",
+      "job_family": "技术类",
+      "locations": "全国（52 城）",
+      "graduation_years": "2027 届",
+      "education": "本科及以上",
+      "majors": [
+        "计算机类",
+        "电子信息类",
+        "自动化类"
+      ],
+      "related_majors": [],
+      "major_note": "公告“研发类”热招岗位含软件开发工程师；专业要求为集团级，具体单位以官网为准。",
+      "headcount": "1000 人（集团合计）",
+      "application_url": "https://career.cec.com.cn/",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "公告已发布",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "中国电子研发类岗位，覆盖集成电路、先进计算、网信产业等板块。",
+      "requirements": [
+        "2027 届本科及以上",
+        "计算机类、电子信息类、自动化类等专业",
+        "以官网具体单位要求为准"
+      ],
+      "process": [
+        "官网投递",
+        "笔试/测评",
+        "面试",
+        "录用"
+      ],
+      "materials": [
+        "以官网为准"
+      ]
+    },
+    {
+      "id": "cec-algo",
+      "campaign_id": "cec-2027",
+      "title": "算法工程师",
+      "employer_name": "中国电子信息产业集团有限公司",
+      "job_family": "技术类",
+      "locations": "全国（52 城）",
+      "graduation_years": "2027 届",
+      "education": "本科及以上",
+      "majors": [
+        "计算机类",
+        "数学类",
+        "自动化类"
+      ],
+      "related_majors": [],
+      "major_note": "公告“研发类”热招岗位含算法工程师；专业要求为集团级，具体单位以官网为准。",
+      "headcount": "1000 人（集团合计）",
+      "application_url": "https://career.cec.com.cn/",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "公告已发布",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "中国电子算法岗位，方向覆盖先进计算与网信产业。",
+      "requirements": [
+        "2027 届本科及以上",
+        "计算机、数学、自动化等相关专业",
+        "以官网具体单位要求为准"
+      ],
+      "process": [
+        "官网投递",
+        "笔试/测评",
+        "面试",
+        "录用"
+      ],
+      "materials": [
+        "以官网为准"
+      ]
+    },
+    {
+      "id": "sgit-ai",
+      "campaign_id": "sgit-2027",
+      "title": "AI 工程师",
+      "employer_name": "国网信息通信产业集团有限公司",
+      "job_family": "技术类",
+      "locations": "北京 / 成都 / 厦门 / 福州",
+      "graduation_years": "2027 届",
+      "education": "本科及以上",
+      "majors": [
+        "计算机类",
+        "电子信息类",
+        "自动化类",
+        "数学类"
+      ],
+      "related_majors": [],
+      "major_note": "公告：专业以电工类、电子信息类、自动化类、数学类为主；在京单位须硕士及以上。",
+      "headcount": "300 人（集团合计）",
+      "application_url": "https://campus.51job.com/SGIT2027/",
+      "deadline": "2026-10-31",
+      "deadline_precision": "date",
+      "status": "报名中",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "国网信通产业集团技术类岗位，方向含电力人工智能、数字孪生、量子通信等。",
+      "requirements": [
+        "2027 届本科及以上",
+        "计算机、电子信息、自动化、数学等相关专业",
+        "在京单位须硕士及以上"
+      ],
+      "process": [
+        "网申",
+        "简历筛选",
+        "综合测评",
+        "录用签约/直通卡"
+      ],
+      "materials": [
+        "学信网学籍验证报告",
+        "就业推荐表",
+        "成绩单",
+        "毕业证/学位证（全部高等教育阶段）"
+      ]
+    },
+    {
+      "id": "sgit-rd",
+      "campaign_id": "sgit-2027",
+      "title": "软硬件研发工程师",
+      "employer_name": "国网信息通信产业集团有限公司",
+      "job_family": "技术类",
+      "locations": "北京 / 天津 / 雄安 / 成都 / 厦门 / 福州",
+      "graduation_years": "2027 届",
+      "education": "本科及以上",
+      "majors": [
+        "计算机类",
+        "电子信息类",
+        "自动化类"
+      ],
+      "related_majors": [],
+      "major_note": "公告技术类岗位含“AI工程师、软硬件研发、算法工程师等”。",
+      "headcount": "300 人（集团合计）",
+      "application_url": "https://campus.51job.com/SGIT2027/",
+      "deadline": "2026-10-31",
+      "deadline_precision": "date",
+      "status": "报名中",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "能源数字化方向的软硬件研发，覆盖通信网络、网络安全、数字终端等业务。",
+      "requirements": [
+        "2027 届本科及以上",
+        "计算机、电子信息、自动化等相关专业",
+        "在京单位须硕士及以上"
+      ],
+      "process": [
+        "网申",
+        "简历筛选",
+        "综合测评",
+        "录用签约/直通卡"
+      ],
+      "materials": [
+        "学信网学籍验证报告",
+        "就业推荐表",
+        "成绩单"
+      ]
+    },
+    {
+      "id": "sgit-algo",
+      "campaign_id": "sgit-2027",
+      "title": "算法工程师",
+      "employer_name": "国网信息通信产业集团有限公司",
+      "job_family": "技术类",
+      "locations": "北京 / 成都 / 西安",
+      "graduation_years": "2027 届",
+      "education": "硕士及以上",
+      "majors": [
+        "计算机类",
+        "数学类",
+        "自动化类"
+      ],
+      "related_majors": [],
+      "major_note": "公告技术类岗位含算法工程师；专业以电子信息类、自动化类、数学类为主。",
+      "headcount": "300 人（集团合计）",
+      "application_url": "https://campus.51job.com/SGIT2027/",
+      "deadline": "2026-10-31",
+      "deadline_precision": "date",
+      "status": "报名中",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "电力人工智能、数字孪生等方向的算法研发。",
+      "requirements": [
+        "2027 届硕士及以上",
+        "计算机、数学、自动化等相关专业"
+      ],
+      "process": [
+        "网申",
+        "简历筛选",
+        "综合测评",
+        "录用签约/直通卡"
+      ],
+      "materials": [
+        "学信网学籍验证报告",
+        "就业推荐表",
+        "成绩单"
+      ]
+    },
+    {
+      "id": "fjtelecom-rd",
+      "campaign_id": "fjtelecom-2027",
+      "title": "研发工程师",
+      "employer_name": "中国电信福建公司",
+      "job_family": "技术类",
+      "locations": "福州 / 厦门 / 莆田 / 泉州 / 漳州 / 龙岩 / 三明 / 南平（含中电福富福州总部）",
+      "graduation_years": "2027 届；县岗位可放宽至 2026 届已毕业未就业",
+      "education": "本科及以上",
+      "majors": [
+        "计算机类",
+        "电子信息类",
+        "电气类",
+        "自动化类",
+        "数学类",
+        "管理科学与工程类"
+      ],
+      "related_majors": [],
+      "major_note": "公告岗位表原文：计算机类、电子信息类、电气类、自动化类、数学类、管理科学与工程类等。",
+      "headcount": "200 人（福建公司 2027 校招总量，含全部岗位）",
+      "application_url": "https://job.fjtelecom.com",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "eligibility_rules": {
+        "version": "manual-2026-10-30",
+        "graduation": {
+          "branches": [
+            { "years": [2027], "note": "2027 届普通高校毕业生" },
+            { "years": [2026], "needsUnemployed": true, "note": "仅县岗位可放宽至 2026 届已毕业未就业" }
+          ]
+        }
+      },
+      "summary": "福建电信技术类研发岗，负责产数功能开发、AI 算法拓展与产品研发，工作地覆盖福建九地市及中电福富福州总部。",
+      "requirements": [
+        "2027 届普通高等院校毕业的本科生、硕士生及博士生，且 2027 年 7 月 31 日前取得相应学历学位证书",
+        "专业符合岗位要求：计算机类、电子信息类、电气类、自动化类、数学类、管理科学与工程类等",
+        "县岗位可放宽至 2026 届已毕业未就业的本科及以上毕业生",
+        "统一笔试报名截止 2027-03-28 22:00（公告原文；简历投递截止未单独公布）"
+      ],
+      "process": [
+        "简历投递",
+        "校园直招（2026 年 9–12 月）",
+        "统一笔试（2027 年 4 月中上旬）",
+        "统一面试（2027 年 4 月下旬或 5 月上旬）",
+        "体检录用（2027 年 6 月）"
+      ],
+      "materials": [
+        "以福建电信招聘官网为准"
+      ]
+    },
+    {
+      "id": "fjtelecom-cloud",
+      "campaign_id": "fjtelecom-2027",
+      "title": "云网工程师",
+      "employer_name": "中国电信福建公司",
+      "job_family": "技术类",
+      "locations": "福州（本部、福清）/ 厦门（本部）/ 宁德（本部）/ 南平（本部）/ 省级单位",
+      "graduation_years": "2027 届；县岗位可放宽至 2026 届已毕业未就业",
+      "education": "本科及以上",
+      "majors": [
+        "计算机类",
+        "电子信息类",
+        "电气类",
+        "自动化类",
+        "数学类",
+        "管理科学与工程类"
+      ],
+      "related_majors": [],
+      "major_note": "公告岗位表原文：计算机类、电子信息类、电气类、自动化类、数学类、管理科学与工程类等。",
+      "headcount": "200 人（福建公司 2027 校招总量，含全部岗位）",
+      "application_url": "https://job.fjtelecom.com",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "eligibility_rules": {
+        "version": "manual-2026-10-30",
+        "graduation": {
+          "branches": [
+            { "years": [2027], "note": "2027 届普通高校毕业生" },
+            { "years": [2026], "needsUnemployed": true, "note": "仅县岗位可放宽至 2026 届已毕业未就业" }
+          ]
+        }
+      },
+      "summary": "福建电信云网工程师，覆盖 IT 需求分析、通信网络维护优化、云计算与网信安全平台运维，工作地在福州、厦门、宁德、南平及省级单位。",
+      "requirements": [
+        "2027 届普通高等院校毕业的本科生、硕士生及博士生，且 2027 年 7 月 31 日前取得相应学历学位证书",
+        "专业符合岗位要求：计算机类、电子信息类、电气类、自动化类、数学类、管理科学与工程类等",
+        "统一笔试报名截止 2027-03-28 22:00（公告原文）"
+      ],
+      "process": [
+        "简历投递",
+        "校园直招（2026 年 9–12 月）",
+        "统一笔试（2027 年 4 月中上旬）",
+        "统一面试（2027 年 4 月下旬或 5 月上旬）",
+        "体检录用（2027 年 6 月）"
+      ],
+      "materials": [
+        "以福建电信招聘官网为准"
+      ]
+    },
+    {
+      "id": "yiligiao-rd",
+      "campaign_id": "yiligiao-2027",
+      "title": "研发工程师",
+      "employer_name": "厦门亿力吉奥信息科技有限公司",
+      "job_family": "技术类",
+      "locations": "厦门",
+      "graduation_years": "2027 届",
+      "education": "硕士",
+      "majors": [
+        "计算机类",
+        "电子信息类"
+      ],
+      "related_majors": [],
+      "major_note": "公告岗位表原文【硕士】：人工智能、计算机技术、计算机科学与技术、软件工程、通信与信息系统、通信工程（含宽带网络、移动通信等）。",
+      "headcount": "未公布",
+      "application_url": "https://campus.51job.com/SGIT2027/",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "国网信通产业集团 2027 届校招技术类岗位，工作地厦门，需求专业为计算机、软件工程、人工智能、通信等硕士。",
+      "requirements": [
+        "2027 届硕士毕业生",
+        "人工智能、计算机技术、计算机科学与技术、软件工程、通信与信息系统等相关专业",
+        "简历投递邮箱 1667018530@qq.com，或通过国网信通产业集团校招页网申"
+      ],
+      "process": [
+        "网申 / 邮件投递",
+        "简历筛选",
+        "综合测评",
+        "录用签约或发放直通卡"
+      ],
+      "materials": [
+        "以国网信通产业集团校招页面为准"
+      ]
+    },
+    {
+      "id": "yiligiao-pm",
+      "campaign_id": "yiligiao-2027",
+      "title": "产品经理",
+      "employer_name": "厦门亿力吉奥信息科技有限公司",
+      "job_family": "产品类",
+      "locations": "厦门",
+      "graduation_years": "2027 届",
+      "education": "硕士",
+      "majors": [
+        "计算机类",
+        "电子信息类"
+      ],
+      "related_majors": [],
+      "major_note": "公告岗位表原文【硕士】：人工智能、智能科学与技术、计算机技术、计算机科学与技术、软件工程、通信工程（含宽带网络、移动通信等）。",
+      "headcount": "未公布",
+      "application_url": "https://campus.51job.com/SGIT2027/",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "status": "报名中",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "国网信通产业集团 2027 届校招业务类岗位（产品经理），需求专业为计算机、软件、人工智能等硕士，工作地厦门。",
+      "requirements": [
+        "2027 届硕士毕业生",
+        "人工智能、智能科学与技术、计算机技术、计算机科学与技术、软件工程、通信工程等相关专业",
+        "简历投递邮箱 1667018530@qq.com"
+      ],
+      "process": [
+        "网申 / 邮件投递",
+        "简历筛选",
+        "综合测评",
+        "录用签约或发放直通卡"
+      ],
+      "materials": [
+        "以国网信通产业集团校招页面为准"
+      ]
+    },
+    {
+      "id": "cnpc-nw-geo",
+      "campaign_id": "cnpc-nw-2027",
+      "title": "物探及软件研发",
+      "employer_name": "中国石油天然气股份有限公司勘探开发研究院西北分院",
+      "job_family": "技术类",
+      "locations": "兰州 / 北京",
+      "graduation_years": "2027 届",
+      "education": "硕士及以上",
+      "majors": [
+        "计算机类",
+        "电子信息类",
+        "电气类"
+      ],
+      "related_majors": [],
+      "major_note": "公告专业方向 2 原文：人工智能、软件工程、计算机科学与技术、计算机应用技术、能源互联网工程、智慧能源工程、计算机网络技术、数据科学与大数据技术、计算机软件与理论、电子与通信工程、物联网等。",
+      "headcount": "12 人（分院 2027 届硕士/博士总需求）",
+      "application_url": "https://zhaopin.cnpc.com.cn/",
+      "deadline": "2026-10-15",
+      "deadline_precision": "date",
+      "status": "已截止",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "summary": "在兰州/北京从事物探及软件研发，含人工智能、软件工程、计算机、数据科学等专业方向；网申平台开放至 2026-10-15。",
+      "requirements": [
+        "2027 届硕士或博士研究生",
+        "本科为相关专业，数学、英语及地球物理基础好，有较强的学术研究与软件开发能力",
+        "工作地点：兰州 / 北京",
+        "集团招聘平台开放时间为 2026-09-09 至 2026-10-15，已截止"
+      ],
+      "process": [
+        "简历发送至 nwgihr@petrochina.com.cn",
+        "中国石油高校毕业生招聘平台网申",
+        "笔试 / 面试",
+        "录用"
+      ],
+      "materials": [
+        "个人简历（发送至 nwgihr@petrochina.com.cn）"
+      ]
+    },
+    {
+      "id": "boc-soft-it",
+      "campaign_id": "boc-soft-2027",
+      "title": "信息科技岗（软件中心）",
+      "employer_name": "中国银行股份有限公司软件中心",
+      "job_family": "技术类",
+      "locations": "北京 / 深圳 / 西安 / 合肥 / 上海 / 武汉 / 成都",
+      "graduation_years": "2027 届（2026-01-01 至 2027-07-31 毕业且初次就业）",
+      "education": "本科及以上",
+      "majors": [
+        "计算机类",
+        "电子信息类",
+        "自动化类",
+        "数学类"
+      ],
+      "related_majors": [],
+      "major_note": "公告原文：计算机、信息安全、人工智能、信息与通信工程、自动化、数学等相关专业毕业生。",
+      "headcount": "180 人（软件中心）",
+      "application_url": "https://campus.chinahr.com/pages/2027-boc",
+      "deadline": "2026-10-09",
+      "deadline_precision": "date",
+      "status": "已截止",
+      "review_status": "verified",
+      "job_level": "position",
+      "majors_unrestricted": false,
+      "eligibility_rules": {
+        "version": "manual-2026-10-30",
+        "graduation": {
+          "branches": [
+            {
+              "years": [],
+              "range": { "startYear": 2026, "startMonth": 1, "endYear": 2027, "endMonth": 7 },
+              "needsFirstEmployment": true,
+              "note": "2026-01-01 至 2027-07-31 毕业且毕业后初次就业"
+            }
+          ]
+        }
+      },
+      "summary": "中国银行软件中心信息科技岗，主要负责全行应用系统开发、测试和维护，工作地含北京、深圳、西安、合肥、上海、武汉、成都；报名已截止。",
+      "requirements": [
+        "满足《中国银行股份有限公司 2027 年全球校园招聘条件》",
+        "计算机、信息安全、人工智能、信息与通信工程、自动化、数学等相关专业",
+        "境内院校毕业生应在 2026-01-01 至 2027-07-31 期间毕业，且为毕业后初次就业",
+        "报名截至 2026-10-09，已截止"
+      ],
+      "process": [
+        "在线注册报名（至 2026-10-09）",
+        "统一笔试（2026 年 10 月中下旬）",
+        "面试",
+        "录用"
+      ],
+      "materials": [
+        "以中国银行全球校园招聘网站要求为准"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-cmcc-1",
+      "campaign_id": "cmcc-2027",
+      "job_id": "cmcc-2027-tech",
+      "field_name": "招聘对象与岗位",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=d1075161341d471c9f25a6d6cc2764b4",
+      "excerpt": "招聘对象：2027届全球高校毕业生、2026届普通高校毕业未就业学生；招聘岗位技术类：通信网络工程师、网络信息安全工程师、智算开发工程师、云计算工程师、大数据工程师、AI大模型算法工程师……",
+      "checked_at": "2026-10-29"
+    },
+    {
+      "id": "ev-cmcc-2",
+      "campaign_id": "cmcc-2027",
+      "job_id": "cmcc-2027-tech",
+      "field_name": "招聘专业",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=d1075161341d471c9f25a6d6cc2764b4",
+      "excerpt": "招聘专业：通信类、电子信息类、计算机类、集成电路类、自动化类、数学类、人工智能类、统计学类、物理学类、经济学类、公共管理类……",
+      "checked_at": "2026-10-29"
+    },
+    {
+      "id": "ev-ct-1",
+      "campaign_id": "ct-2027",
+      "job_id": "ct-2027-tech",
+      "field_name": "公告与期限",
+      "source_url": "https://scc.shzu.edu.cn/campus/view/id/1117813",
+      "excerpt": "中国电信集团有限公司2027年度校园招聘公告；发布时间 2026-08-24；页面显示过期时间 2026-11-22（平台展示期限，非官方截止）。",
+      "checked_at": "2026-10-29"
+    },
+    {
+      "id": "ev-unicom-1",
+      "campaign_id": "unicom-2027",
+      "job_id": "unicom-2027-tech",
+      "field_name": "招聘对象与流程",
+      "source_url": "https://smcareer.xmu.edu.cn/info/1008/32515.htm",
+      "excerpt": "招聘对象：2027届国内外高校毕业的本科生、硕士及博士研究生；2026届未就业毕业生。流程：投递简历（8月底开始）--简历筛选（9月-10月）--在线统一笔试（11月上旬）--面试测评（11月-12月）。",
+      "checked_at": "2026-10-29"
+    },
+    {
+      "id": "ev-cnd-1",
+      "campaign_id": "cnd-2027",
+      "job_id": null,
+      "field_name": "招聘对象与规模",
+      "source_url": "https://www.ncss.cn/student/jobs/6PCn5zF3fM3ALdUWEnF1uQ/detail.html",
+      "excerpt": "建发集团2027届秋季校园招聘；招聘 600 人；专业不限；招聘对象：毕业时间在2026年9月至2027年8月的国内外应届生。",
+      "checked_at": "2026-10-29"
+    },
+    {
+      "id": "ev-cnd-2",
+      "campaign_id": "cnd-2027",
+      "job_id": null,
+      "field_name": "岗位列表",
+      "source_url": "https://www.ncss.cn/student/jobs/6PCn5zF3fM3ALdUWEnF1uQ/detail.html",
+      "excerpt": "【建发房产】数智AI岗、城市/客户研究岗、城市规划岗、商业管理岗、设计/营销管理岗、财务岗；【建发致新】业务岗、商务岗、项目管理岗、技术岗（研发/产品/AI）、职能支持岗；【建发健康】临床医师、医疗设备维保工程师、临床研究协调员。",
+      "checked_at": "2026-10-29"
+    },
+    {
+      "id": "ev-sgcc-1",
+      "campaign_id": "sgcc-2027",
+      "job_id": null,
+      "field_name": "公告状态",
+      "source_url": "https://jyw.mnnu.edu.cn/campus/view/id/697971",
+      "excerpt": "【招聘信息】国家电网有限公司2027年招聘高校毕业生公告；发布时间 2026-10-19；页面未展示公告正文。",
+      "checked_at": "2026-10-29"
+    },
+    {
+      "id": "ev-709-1",
+      "campaign_id": "csic709-2027",
+      "job_id": "csic709-soft",
+      "field_name": "岗位与需求专业",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=7a7a4a57e9464d7bbf6f05b0b407bce9",
+      "excerpt": "硕士研究生需求岗位：软件工程师、硬件工程师、算法工程师、售前工程师、机电工程师、管理岗；需求专业：计算机科学与技术、软件工程、人工智能、控制科学与工程、网络空间安全……",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-709-2",
+      "campaign_id": "csic709-2027",
+      "job_id": "csic709-sys",
+      "field_name": "博士岗位",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=7a7a4a57e9464d7bbf6f05b0b407bce9",
+      "excerpt": "博士研究生需求岗位：系统设计师；博士薪酬福利：25-50万，安家费20-50万。",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-709-3",
+      "campaign_id": "csic709-2027",
+      "job_id": null,
+      "field_name": "投递方式",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=7a7a4a57e9464d7bbf6f05b0b407bce9",
+      "excerpt": "校招流程：简历投递--线上测评—专业面试--offer--入职报到；投递渠道：http://u.51job.com/imARNrn。",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-12-1",
+      "campaign_id": "cetc12-2027",
+      "job_id": "cetc12-vacuum",
+      "field_name": "岗位表",
+      "source_url": "https://jdjyw.jlu.edu.cn/mportal/recruit/details?id=b8417f5526a04418b94120de0192d5bb",
+      "excerpt": "序号 1 岗位名称 真空电子器件研制 所需专业 计算机科学与技术类、电子科学与技术类、电子信息类、材料类……软件工程类。",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-cec-1",
+      "campaign_id": "cec-2027",
+      "job_id": "cec-soft",
+      "field_name": "热招岗位与专业",
+      "source_url": "https://jdjyw.jlu.edu.cn/mportal/recruit/details?id=357927bc887841c0b77a636c7549fe1e",
+      "excerpt": "研发类：IC设计/验证工程师、算法工程师、软件开发工程师、电气工程师、硬件工程师……招聘专业：计算机类、电子信息类、自动化类、软件工程类……",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-sgit-1",
+      "campaign_id": "sgit-2027",
+      "job_id": "sgit-ai",
+      "field_name": "岗位与专业",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=59f3609ca6784e11881d82a950e9e945",
+      "excerpt": "技术类：AI工程师、软硬件研发、算法工程师等；专业以电工类、电子信息类、自动化类、数学类为主；提前批校园招聘（即日起-2026年10月底）。",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-fjt-rd",
+      "campaign_id": "fjtelecom-2027",
+      "job_id": "fjtelecom-rd",
+      "field_name": "岗位职责",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=8e494e84499f4809abe4c7692ddee0c3",
+      "excerpt": "负责产数功能开发、二次开发、封装测试、产数功能实施和性能调优等；负责AI算法拓展及产品研发等；负责开发需求分析、设计以及编码、调测、维护等",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-fjt-cloud",
+      "campaign_id": "fjtelecom-2027",
+      "job_id": "fjtelecom-cloud",
+      "field_name": "岗位职责",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=8e494e84499f4809abe4c7692ddee0c3",
+      "excerpt": "负责AI大数据挖掘等IT需求分析、系统设计、开发、支撑维护等；通信网络维护、优化与支撑保障等；云计算/网信安全等平台及系统维护、优化及支撑等",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-fjt-major",
+      "campaign_id": "fjtelecom-2027",
+      "job_id": null,
+      "field_name": "需求专业与工作地点",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=8e494e84499f4809abe4c7692ddee0c3",
+      "excerpt": "计算机类、电子信息类、电气类、自动化类、数学类、管理科学与工程类等",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-fjt-deadline",
+      "campaign_id": "fjtelecom-2027",
+      "job_id": null,
+      "field_name": "报名与截止",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=8e494e84499f4809abe4c7692ddee0c3",
+      "excerpt": "统一笔试报名截止时间：2027年3月28日22:00",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-ylgj-rd",
+      "campaign_id": "yiligiao-2027",
+      "job_id": "yiligiao-rd",
+      "field_name": "需求专业",
+      "source_url": "https://smcareer.xmu.edu.cn/info/1008/34055.htm",
+      "excerpt": "【硕士】人工智能、计算机技术、计算机科学与技术、软件工程、通信与信息系统、通信工程(含宽带网络、移动通信等)",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-ylgj-pm",
+      "campaign_id": "yiligiao-2027",
+      "job_id": "yiligiao-pm",
+      "field_name": "需求专业",
+      "source_url": "https://smcareer.xmu.edu.cn/info/1008/34055.htm",
+      "excerpt": "【硕士】人工智能、智能科学与技术、计算机技术、计算机科学与技术、软件工程、通信工程(含宽带网络、移动通信等)",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-cnpc-1",
+      "campaign_id": "cnpc-nw-2027",
+      "job_id": "cnpc-nw-geo",
+      "field_name": "岗位与需求专业",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=9b4f62deef07419d864b1198716e170c",
+      "excerpt": "专业方向2：人工智能、软件工程、计算机科学与技术、计算机应用技术、能源互联网工程、智慧能源工程、计算机网络技术、数据科学与大数据技术、计算机软件与理论",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-cnpc-2",
+      "campaign_id": "cnpc-nw-2027",
+      "job_id": null,
+      "field_name": "网申时间",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=9b4f62deef07419d864b1198716e170c",
+      "excerpt": "(开放时间：2026年9月9日至10月15日)",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-boc-1",
+      "campaign_id": "boc-soft-2027",
+      "job_id": "boc-soft-it",
+      "field_name": "岗位职责",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=f8b5874fd3bb496da8bb2d6581ac66f5",
+      "excerpt": "主要负责全行应用系统开发、测试和维护工作。",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-boc-2",
+      "campaign_id": "boc-soft-2027",
+      "job_id": "boc-soft-it",
+      "field_name": "需求专业",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=f8b5874fd3bb496da8bb2d6581ac66f5",
+      "excerpt": "计算机、信息安全、人工智能、信息与通信工程、自动化、数学等相关专业毕业生。",
+      "checked_at": "2026-10-30"
+    },
+    {
+      "id": "ev-boc-3",
+      "campaign_id": "boc-soft-2027",
+      "job_id": null,
+      "field_name": "报名与截止",
+      "source_url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=f8b5874fd3bb496da8bb2d6581ac66f5",
+      "excerpt": "应聘者即日起至10月9日，可登录中国银行全球校园招聘网站查询相关信息，在线注册并填写个人信息后，选择总行直属机构软件中心的岗位进行在线报名",
+      "checked_at": "2026-10-30"
+    }
+  ]
+}

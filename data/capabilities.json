@@ -1,0 +1,52 @@
+[
+  {
+    "id": "A",
+    "name": "报名资格查证",
+    "tools": [
+      "get_job_evidence",
+      "lookup_major_catalog",
+      "check_eligibility"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "B",
+    "name": "招聘变化追踪与影响分析",
+    "tools": [
+      "list_changes",
+      "get_version_diff",
+      "check_eligibility"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "C",
+    "name": "岗位针对性模拟面试",
+    "tools": [
+      "start_interview",
+      "record_answer",
+      "finish_interview"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "D",
+    "name": "跨企业备考任务合并",
+    "tools": [
+      "get_exam_evidence",
+      "merge_topics",
+      "schedule_tasks"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "E",
+    "name": "投递材料预检",
+    "tools": [
+      "get_material_requirements",
+      "inspect_file",
+      "compare_materials"
+    ],
+    "status": "planned"
+  }
+]

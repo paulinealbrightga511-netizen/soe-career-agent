@@ -1,0 +1,106 @@
+[
+  {
+    "id": "source-01",
+    "name": "国聘",
+    "url": "https://www.iguopin.com/",
+    "note": "发现线索，含非国企",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-02",
+    "name": "国家大学生就业服务平台",
+    "url": "https://www.ncss.cn/",
+    "note": "截图线索，待核验具体公告",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-03",
+    "name": "福建省国企招聘平台",
+    "url": "https://gzw.fujian.gov.cn/zwgk/rsxx/zpxx/",
+    "note": "官方来源，区分校招社招",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-04",
+    "name": "福州市国资委招聘",
+    "url": "https://gzw.fuzhou.gov.cn/zwgk/zpxx/",
+    "note": "官方来源",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-05",
+    "name": "应届生求职网",
+    "url": "https://www.yingjiesheng.com/",
+    "note": "转载线索，不独立认定国企身份",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-06",
+    "name": "国家电网招聘",
+    "url": "https://zhaopin.sgcc.com.cn/",
+    "note": "截图提供入口，待逐页核验",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-07",
+    "name": "中国移动招聘",
+    "url": "https://job.10086.cn/",
+    "note": "截图提供入口，待逐页核验",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-08",
+    "name": "中国电信招聘",
+    "url": "https://job.chinatelecom.com.cn/",
+    "note": "截图提供入口，待逐页核验",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-09",
+    "name": "国家能源招聘",
+    "url": "https://zhaopin.chnenergy.com.cn/",
+    "note": "截图提供入口，待逐页核验",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-10",
+    "name": "中国石油招聘",
+    "url": "https://zhaopin.cnpc.com.cn/",
+    "note": "截图提供入口，待逐页核验",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-11",
+    "name": "八闽国资",
+    "url": "https://gzw.fujian.gov.cn/gzgk/ssqy_1/",
+    "note": "官网展示公众号入口；文章未读取",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-12",
+    "name": "建发招聘",
+    "url": "https://www.chinacdc.com/join/",
+    "note": "官网展示微信公众号入口；文章未读取",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  },
+  {
+    "id": "source-13",
+    "name": "国贸控股官方微信",
+    "url": "https://www.itgholding.com.cn/en/",
+    "note": "官网展示微信入口；文章未读取",
+    "access_mode": "manual_review",
+    "automatic_collection_enabled": false
+  }
+]

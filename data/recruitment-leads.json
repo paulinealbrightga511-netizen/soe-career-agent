@@ -1,0 +1,30 @@
+[
+  {
+    "id": "lead-001",
+    "company": "厦门建发集团有限公司",
+    "title": "2027届秋季校园招聘",
+    "url": "https://career.nankai.edu.cn/correcruit/content/id/118728.html",
+    "application_url": "https://chinacdc.zhiye.com/campus",
+    "source_type": "高校就业网转载，官网链接已交叉确认",
+    "status": "待逐岗核验",
+    "note": "包含数智AI及技术方向线索，不代表当前仍开放；应届范围和截止需逐岗查证"
+  },
+  {
+    "id": "lead-002",
+    "company": "厦门国贸控股集团有限公司",
+    "title": "国贸股份2027届秋季全球校园招聘",
+    "url": "https://itgholding.zhiye.com/gmgfgg?key=gmgf",
+    "source_type": "招聘系统检索结果",
+    "status": "待核验",
+    "note": "计算机岗位、具体用人单位、截止尚未提取"
+  },
+  {
+    "id": "lead-003",
+    "company": "厦门建发集团有限公司",
+    "title": "AI开发工程师 J13794",
+    "url": "https://chinacdc.zhiye.com/recruitment",
+    "source_type": "招聘系统列表",
+    "status": "待核验",
+    "note": "明确为社会招聘，不得默认归为应届校招；仅保留计算机相关线索"
+  }
+]

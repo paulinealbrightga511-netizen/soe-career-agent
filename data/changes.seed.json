@@ -1,0 +1,106 @@
+{
+  "versions": [
+    {
+      "id": "ver-cnd-1",
+      "campaign_id": "cnd-2027",
+      "version_label": "v1 · 2026-09-14 原始简章",
+      "fingerprint": "cnd-2027-v1",
+      "captured_at": "2026-09-14",
+      "note": "建发集团 2027 届秋招原始简章快照；岗位专业要求为“专业不限”。",
+      "extracted": {
+        "job_id": "cnd-2027-design",
+        "majors": [],
+        "major_note": "简章标注“专业不限”。",
+        "deadline": null,
+        "deadline_precision": "unknown"
+      }
+    },
+    {
+      "id": "ver-cnd-2",
+      "campaign_id": "cnd-2027",
+      "version_label": "v2 · 2026-10-10（模拟变更）",
+      "fingerprint": "cnd-2027-v2-sim",
+      "captured_at": "2026-10-10",
+      "note": "模拟数据：假设单位在 10 月 10 日收窄设计/营销管理岗专业范围，并公布截止日。仅用于演示，不代表真实公告。",
+      "extracted": {
+        "job_id": "cnd-2027-design",
+        "majors": ["设计学类", "建筑类"],
+        "major_note": "模拟：设计/营销管理岗明确要求设计学类、建筑类。",
+        "deadline": "2026-11-05",
+        "deadline_precision": "date"
+      }
+    },
+    {
+      "id": "ver-ct-1",
+      "campaign_id": "ct-2027",
+      "version_label": "v1 · 2026-08-24 原始公告",
+      "fingerprint": "ct-2027-v1",
+      "captured_at": "2026-08-24",
+      "note": "中国电信 2027 校招原始公告快照；对象为 2027 届。",
+      "extracted": {
+        "job_id": "ct-2027-tech",
+        "graduation_years": "2027 届",
+        "deadline": null,
+        "deadline_precision": "unknown"
+      }
+    },
+    {
+      "id": "ver-ct-2",
+      "campaign_id": "ct-2027",
+      "version_label": "v2 · 2026-10-12（模拟变更）",
+      "fingerprint": "ct-2027-v2-sim",
+      "captured_at": "2026-10-12",
+      "note": "模拟数据：假设单位补充“2026 届未就业毕业生也可报名”。仅用于演示，不代表真实公告。",
+      "extracted": {
+        "job_id": "ct-2027-tech",
+        "graduation_years": "2027 届；2026 届未就业",
+        "deadline": "2026-11-22",
+        "deadline_precision": "date"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "chg-cnd-1",
+      "campaign_id": "cnd-2027",
+      "old_version": "ver-cnd-1",
+      "new_version": "ver-cnd-2",
+      "created_at": "2026-10-10",
+      "is_simulated": 1,
+      "reviewed": 1,
+      "diffs": [
+        {
+          "field": "专业要求",
+          "before": "专业不限",
+          "after": "设计学类、建筑类（仅设计/营销管理岗）"
+        },
+        {
+          "field": "报名截止",
+          "before": "未公布",
+          "after": "2026-11-05"
+        }
+      ]
+    },
+    {
+      "id": "chg-ct-1",
+      "campaign_id": "ct-2027",
+      "old_version": "ver-ct-1",
+      "new_version": "ver-ct-2",
+      "created_at": "2026-10-12",
+      "is_simulated": 1,
+      "reviewed": 1,
+      "diffs": [
+        {
+          "field": "招聘对象",
+          "before": "2027 届",
+          "after": "2027 届；2026 届未就业"
+        },
+        {
+          "field": "报名截止",
+          "before": "未公布",
+          "after": "2026-11-22"
+        }
+      ]
+    }
+  ]
+}

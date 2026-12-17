@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "outDir": ".test-build",
+    "rootDir": ".",
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "types": ["node"]
+  },
+  "include": [
+    "lib/eligibility.ts",
+    "lib/majors.ts",
+    "lib/queries.ts",
+    "lib/db.ts",
+    "lib/materials.ts",
+    "lib/report.ts",
+    "lib/interview.ts",
+    "lib/parse.ts",
+    "lib/body.ts"
+  ]
+}

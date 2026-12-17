@@ -1,0 +1,45 @@
+{
+  "note": "按岗位类别整理的知识点，用于合并备考。不是企业官方考试大纲；官方未公布大纲时，页面会标注“建议任务”。",
+  "families": {
+    "技术类": [
+      { "id": "cs-algo", "name": "数据结构与算法", "minutes": 120, "merge": "cs-algo", "prereq": [] },
+      { "id": "db", "name": "数据库与 SQL", "minutes": 90, "merge": "db", "prereq": [] },
+      { "id": "network", "name": "计算机网络", "minutes": 60, "merge": "network", "prereq": [] },
+      { "id": "os", "name": "操作系统", "minutes": 60, "merge": "os", "prereq": [] },
+      { "id": "lang", "name": "编程语言与工程基础", "minutes": 90, "merge": "lang", "prereq": [] },
+      { "id": "project", "name": "项目复盘与追问演练", "minutes": 60, "merge": "project", "prereq": ["lang"] }
+    ],
+    "市场类": [
+      { "id": "mkt", "name": "市场营销基础", "minutes": 90, "merge": "mkt", "prereq": [] },
+      { "id": "xingce-verbal", "name": "行测·言语理解", "minutes": 60, "merge": "xingce-verbal", "prereq": [] },
+      { "id": "case", "name": "商业案例分析", "minutes": 60, "merge": "case", "prereq": ["mkt"] },
+      { "id": "comm", "name": "商务沟通与表达", "minutes": 45, "merge": "comm", "prereq": [] }
+    ],
+    "综合类": [
+      { "id": "xingce-math", "name": "行测·数量关系", "minutes": 60, "merge": "xingce-math", "prereq": [] },
+      { "id": "finance", "name": "财务与会计基础", "minutes": 90, "merge": "finance", "prereq": [] },
+      { "id": "writing", "name": "公文写作", "minutes": 60, "merge": "writing", "prereq": [] },
+      { "id": "law", "name": "法律常识", "minutes": 60, "merge": "law", "prereq": [] }
+    ],
+    "业务类": [
+      { "id": "supply", "name": "供应链基础", "minutes": 90, "merge": "supply", "prereq": [] },
+      { "id": "trade", "name": "国际贸易实务", "minutes": 60, "merge": "trade", "prereq": [] },
+      { "id": "english", "name": "商务英语", "minutes": 60, "merge": "english", "prereq": [] },
+      { "id": "xingce-data", "name": "行测·资料分析", "minutes": 60, "merge": "xingce-data", "prereq": [] }
+    ],
+    "设计营销类": [
+      { "id": "design", "name": "设计基础与作品集整理", "minutes": 120, "merge": "design", "prereq": [] },
+      { "id": "mkt-design", "name": "营销策划", "minutes": 60, "merge": "mkt", "prereq": [] },
+      { "id": "xingce-logic", "name": "行测·判断推理", "minutes": 60, "merge": "xingce-logic", "prereq": [] }
+    ],
+    "医疗类": [
+      { "id": "clinic", "name": "临床医学基础", "minutes": 180, "merge": "clinic", "prereq": [] },
+      { "id": "medlaw", "name": "医疗法规与职业规范", "minutes": 45, "merge": "medlaw", "prereq": [] },
+      { "id": "interview-med", "name": "面试表达与职业认知", "minutes": 45, "merge": "interview", "prereq": [] }
+    ]
+  },
+  "common": [
+    { "id": "interview", "name": "面试表达与复盘", "minutes": 60, "merge": "interview", "prereq": [] },
+    { "id": "xingce-data-all", "name": "行测·资料分析", "minutes": 60, "merge": "xingce-data", "prereq": [] }
+  ]
+}

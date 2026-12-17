@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# next
+.next/
+.test-build/
+out/
+
+# local env & secrets
+.env
+.env.local
+.env.*.local
+
+# sqlite runtime data
+data/app.db
+data/app.db-shm
+data/app.db-wal
+*.db
+*.db-shm
+*.db-wal
+
+# local temp
+_tmp/
+*.tsbuildinfo
+*.log
+.DS_Store
+
+# unpublished assets
+public/preview-*.png
+public/v3-*.png
